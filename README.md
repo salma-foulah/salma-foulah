@@ -93,20 +93,20 @@ Interested in full-stack web, REST APIs, and products where AI assists the user 
 | **Tools and methods** | Git, OOP, Agile |
 | **Spoken languages** | Arabic (native), French (C1), English (C1) |
 
-<details>
-<summary>🎓 Education and certifications</summary>
+## 🎓 Education
 
 - **EMSI**, Engineering degree, Networks & Information Systems, 2022 to 2027 (expected)
 - Preparatory classes (MPSI), 2021 to 2022
 - Baccalaureate in Mathematical Sciences, Newton International School, 2021 (Assez Bien)
-- GCI World, Data Science, The University of Tokyo, 2026 (final exam passed)
-- Agile Project Management, Google, 2026
-- Introduction to Big Data, UC San Diego, 2026
-- Software Design and Project Management, HKUST, 2025
-- Object-Oriented Programming in C++, EPFL, 2025
-- Using Python to Access Web Data and Interactivity with JavaScript, University of Michigan, 2025
 
-</details>
+## 📜 Certifications
+
+- **GCI World, Data Science**, The University of Tokyo, 2026 (final exam passed)
+- **Agile Project Management**, Google, 2026
+- **Introduction to Big Data**, UC San Diego, 2026
+- **Software Design and Project Management**, HKUST, 2025
+- **Object-Oriented Programming in C++**, EPFL, 2025
+- **Using Python to Access Web Data** and **Interactivity with JavaScript**, University of Michigan, 2025
 
 ---
 
