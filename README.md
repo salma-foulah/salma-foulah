@@ -1,15 +1,32 @@
 <div align="center">
 
-# Salma Foulah
+<img src="./banner.svg" alt="Salma Foulah, engineering student in Networks and Information Systems" width="100%">
 
-**Full-stack developer · 5th-year engineering student (Networks & Information Systems, EMSI)**
+<br>
 
-I build web apps with React and Django that handle real workflows, from role-based order tracking to in-browser video recording.
+I build web apps and REST APIs with React, Django and Spring Boot, from order tracking to video recording to invoicing.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-salma--foulah--dev-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/salma-foulah-dev)
-[![Email](https://img.shields.io/badge/Email-s.foulah7@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:s.foulah7@gmail.com)
+<br>
+
+![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20PFE%20INTERNSHIPS-2dd4bf?style=for-the-badge&labelColor=0a1020)
+![Start](https://img.shields.io/badge/START-FEBRUARY%202027-fbbf24?style=for-the-badge&labelColor=0a1020)
+![Location](https://img.shields.io/badge/BASED%20IN-MOHAMMEDIA%2C%20MOROCCO-3b82f6?style=for-the-badge&labelColor=0a1020)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-salma--foulah--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/salma-foulah-dev)
+[![Email](https://img.shields.io/badge/Email-s.foulah7@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:s.foulah7@gmail.com)
 
 </div>
+
+```text
+┌─ PROFILE ───────────────────────────────────────────────
+│ STUDENT      : SALMA FOULAH // EMSI
+│ PROGRAMME    : NETWORKS & INFORMATION SYSTEMS (2022 - 2027)
+│ FOCUS        : FULL-STACK WEB / REST APIs / DATA
+│ EXPERIENCE   : ELECTRONIC INNOVATION (2026) / JOBGATE STUDIO (2025)
+│ STACK        : REACT / DJANGO / SPRING BOOT / POSTGRESQL
+│ LOOKING FOR  : 5-MONTH PFE INTERNSHIP, FEBRUARY 2027
+└─────────────────────────────────────────────────────────
+```
 
 ---
 
@@ -20,14 +37,14 @@ Interested in full-stack web, REST APIs, and products where AI assists the user 
 
 ## 🔭 Right now
 
-- 🔨 Next on **Elevator Order System** (my PFA 2025/2026 project): automated tests and an Excel import for the reference data
+- 🎓 Final year at EMSI, preparing for my PFE internship in February 2027
 - 📚 Deepening Data Science (University of Tokyo GCI) and Big Data (UC San Diego)
 - 🧪 Practising clean architecture and API design with Django REST Framework
 
 ## 🚀 Featured work
 
 ### 🛗 Elevator Order System
-*Final-year project, built during my internship at Electronic Innovation (14 June to 31 August 2026)*
+*Final-year project, built during my internship at Electronic Innovation, Casablanca (June to August 2026)*
 
 **Problem:** Elevator orders were handled through Excel files and passed between sellers, pilots and production, with references built by hand and no single place to see where an order stood.
 **Solution:** A multi-role web app with a 6-module Django back end and a React front end.
@@ -41,7 +58,7 @@ Interested in full-stack web, REST APIs, and products where AI assists the user 
 `React` `Vite` `Tailwind CSS` `Django REST Framework` `JWT` `SQLite` `Google Gemini`
 
 ### 🎥 Video Presentation Studio for JOBGATE
-*HR startup incubated at UM6P · EMSI Summer Internship Competition 2025 · team of two, 8 weeks*
+*Internship, July to September 2025 · HR startup incubated at UM6P · EMSI Summer Internship Competition 2025 · team of two, 8 weeks*
 
 **Problem:** Candidates need to record a good presentation video from any device, without technical help.
 **Solution:** I built the front end of the studio and the upload and authentication back end.
@@ -49,7 +66,7 @@ Interested in full-stack web, REST APIs, and products where AI assists the user 
 - Guided recording from **30 s to 5 min** with on-screen prompts, using WebRTC and MediaRecorder
 - **3 automatic quality checks** before recording: audio, lighting, framing
 - Responsive on desktop and mobile
-- Secure upload endpoint with JWT auth and **3 automatic retries** on network failure
+- Secure upload endpoint with JWT auth: a maximum-length video uploads in **under 1 minute**, with **3 automatic retries** on network failure
 
 `React` `Tailwind CSS` `WebRTC` `Django REST Framework` `JWT` `PostgreSQL`
 
@@ -70,17 +87,19 @@ Interested in full-stack web, REST APIs, and products where AI assists the user 
 | | |
 | --- | --- |
 | **Front end** | React, Vite, Tailwind CSS, JavaScript, HTML5, CSS3, WebRTC |
-| **Back end** | Python, Django, Django REST Framework, Java, Spring Boot, Spring Security, JPA, JWT, Gemini API |
+| **Back end and APIs** | Django, Django REST Framework, Spring Boot, Spring Security, JPA/Hibernate, JWT, Google Gemini API |
+| **Programming** | Python, Java, C, C++ |
 | **Data** | PostgreSQL, MySQL, SQLite |
-| **Also** | Java, C, C++, Git, OOP, Agile |
-| **Languages** | Arabic (native), French (C1), English (C1) |
+| **Tools and methods** | Git, OOP, Agile |
+| **Spoken languages** | Arabic (native), French (C1), English (C1) |
 
 <details>
 <summary>🎓 Education and certifications</summary>
 
 - **EMSI**, Engineering degree, Networks & Information Systems, 2022 to 2027 (expected)
 - Preparatory classes (MPSI), 2021 to 2022
-- GCI World, Data Science, The University of Tokyo, 2026
+- Baccalaureate in Mathematical Sciences, Newton International School, 2021 (Assez Bien)
+- GCI World, Data Science, The University of Tokyo, 2026 (final exam passed)
 - Agile Project Management, Google, 2026
 - Introduction to Big Data, UC San Diego, 2026
 - Software Design and Project Management, HKUST, 2025
@@ -92,5 +111,5 @@ Interested in full-stack web, REST APIs, and products where AI assists the user 
 ---
 
 <div align="center">
-<sub>Based in Mohammedia, Morocco · Outside of code: books on philosophy and psychology, and DIY projects</sub>
+<sub>Based in Mohammedia, Morocco · Outside of code: reading (philosophy, psychology, personal development) and DIY projects</sub>
 </div>
