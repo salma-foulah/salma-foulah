@@ -18,14 +18,14 @@ I build web apps and REST APIs with React, Django and Spring Boot, from order tr
 </div>
 
 ```text
-┌─ PROFILE ───────────────────────────────────────────────
-│ STUDENT      : SALMA FOULAH // EMSI
-│ PROGRAMME    : NETWORKS & INFORMATION SYSTEMS (2022 - 2027)
-│ FOCUS        : FULL-STACK WEB / REST APIs / DATA
-│ EXPERIENCE   : ELECTRONIC INNOVATION (2026) / JOBGATE STUDIO (2025)
-│ STACK        : REACT / DJANGO / SPRING BOOT / POSTGRESQL
-│ LOOKING FOR  : 5-MONTH PFE INTERNSHIP, FEBRUARY 2027
-└─────────────────────────────────────────────────────────
++- PROFILE ----------------------------------------------------------+
+| STUDENT     : SALMA FOULAH // EMSI                                 |
+| PROGRAMME   : NETWORKS & INFORMATION SYSTEMS (2022 - 2027)         |
+| FOCUS       : FULL-STACK WEB / REST APIs / DATA                    |
+| EXPERIENCE  : ELECTRONIC INNOVATION (2026) / JOBGATE STUDIO (2025) |
+| STACK       : REACT / DJANGO / SPRING BOOT / POSTGRESQL            |
+| LOOKING FOR : 5-MONTH PFE INTERNSHIP, FEBRUARY 2027                |
++--------------------------------------------------------------------+
 ```
 
 ---
